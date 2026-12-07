@@ -1,7 +1,7 @@
 {
   "client": "Louisville Lead Inspections",
-  "checked": "2026-11-30",
-  "checked_label": "Nov 30, 2026",
+  "checked": "2026-12-07",
+  "checked_label": "Dec 7, 2026",
   "stats": [
     {
       "value": "#1",
@@ -12,8 +12,8 @@
       "label": "target searches on page 1"
     },
     {
-      "value": "200+",
-      "label": "local articles published in 8 weeks"
+      "value": "230+",
+      "label": "local articles published in 9 weeks"
     },
     {
       "value": "2 weeks",
@@ -42,12 +42,12 @@
       "position": 2
     },
     {
-      "search": "louisville lead testing rental",
-      "position": 3
+      "search": "lead inspection louisville",
+      "position": 2
     }
   ],
   "page_one": 11,
   "tracked": 12,
-  "articles": 206,
-  "updated_at": "2026-11-30T17:17:56+00:00"
+  "articles": 231,
+  "updated_at": "2026-12-07T17:18:10+00:00"
 }
