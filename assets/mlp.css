@@ -365,7 +365,7 @@ html, body { overflow-x: clip !important; }
 #mlp-fs .mlp-cta-mail a { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.55); font-weight: 600; }
 #mlp-fs .mlp-cta-mail a:hover { border-bottom-color: #fff; }
 
-#mlp-fs .mlp-book-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: start; }
+#mlp-fs .mlp-book-grid { display: grid; grid-template-columns: 0.7fr 1.3fr; gap: 48px; align-items: start; }
 #mlp-fs .mlp-book-copy { position: sticky; top: calc(var(--nav-h) + 32px); }
 #mlp-fs .mlp-book-copy h2 { font-size: clamp(2.1rem, 4vw, 3.2rem); }
 #mlp-fs .mlp-book-copy > p { margin: 0 0 32px; max-width: 460px; }
