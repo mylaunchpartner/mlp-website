@@ -87,6 +87,22 @@
     window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
   });
 
+  /* "Copy email address" buttons */
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-mlp-copy]');
+    if (!b) return;
+    var text = b.getAttribute('data-mlp-copy'), label = b.textContent;
+    function done(ok) { b.textContent = ok ? 'Copied!' : text; setTimeout(function () { b.textContent = label; }, 2200); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else {
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (err) {}
+      document.body.removeChild(ta); done(ok);
+    }
+  });
+
   /* Reveal on scroll */
   var items = root.querySelectorAll('.mlp-reveal');
   if ('IntersectionObserver' in window) {
