@@ -83,7 +83,8 @@
     function pageSchema() { if (window.MLPSEO) window.MLPSEO.page(); else seo.addEventListener('load', function () { window.MLPSEO && window.MLPSEO.page(); }); }
     pageSchema();
 
-    return script(url('assets/mlp.js'));
+    return script(url('assets/mlp.js'))
+      .then(function () { return script('https://link.msgsndr.com/js/form_embed.js'); });
   }).catch(function (err) {
     if (window.console) console.error('[MLP loader]', err);
     mount.style.minHeight = '';
