@@ -562,7 +562,10 @@ html, body { overflow-x: clip !important; }
 #mlp-fs .mlp-interest-alt .mlp-btn { width: 100%; justify-content: center; font-size: 14px; padding: 12px 14px; cursor: pointer; }
 @media (max-width: 420px) { #mlp-fs .mlp-interest-alt { grid-template-columns: 1fr; } }
 
-/* Website inquiry form (GHL iframe) 2026-12-08 */
-#mlp-fs .mlp-interest-form { padding: 36px 28px 24px; }
-#mlp-fs .mlp-interest-form iframe { display: block; margin: 8px -8px 0; width: calc(100% + 16px) !important; min-height: 520px; }
-@media (max-width: 640px) { #mlp-fs .mlp-interest-form { padding: 26px 14px 18px; } #mlp-fs .mlp-interest-form iframe { min-height: 760px; } }
+/* Website inquiry form (GHL iframe) 2026-12-08, compacted */
+#mlp-fs .mlp-interest-form { padding: 26px 24px 16px; }
+#mlp-fs .mlp-interest-form h3 { font-size: 1.35rem; margin-bottom: 4px; }
+#mlp-fs .mlp-interest-form > p { font-size: 0.95rem; margin: 0; }
+#mlp-fs .mlp-interest-form iframe { display: block; margin: 6px -8px 0; width: calc(100% + 16px) !important; min-height: 380px; }
+#mlp-fs .mlp-interest-form .mlp-interest-addr { margin-top: 6px; font-size: 13px; }
+@media (max-width: 640px) { #mlp-fs .mlp-interest-form { padding: 22px 12px 14px; } #mlp-fs .mlp-interest-form iframe { min-height: 600px; } }
